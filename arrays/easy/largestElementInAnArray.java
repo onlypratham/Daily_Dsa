@@ -4,7 +4,14 @@ import java.util.Scanner;
 
 public class largestElementInAnArray {
     public static void largestElement( int arr[], int n ){
-
+        int largest = arr[0];
+        for (int i = 0; i < n; i++) {
+            if(arr[i]> largest){
+                largest = arr[i];
+            }
+            
+        }
+        System.out.print(largest);
     }
         
     public static void main(String[] args) {
@@ -16,5 +23,6 @@ public class largestElementInAnArray {
         for(int i = 0; i<n; i++){
             arr[i] = sc.nextInt();
         }
+        largestElement(arr, n);
     }
 }
